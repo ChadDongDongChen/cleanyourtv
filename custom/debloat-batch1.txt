@@ -1,0 +1,15 @@
+com.tianci.ad
+com.tv.morefun.mfstarter
+tv.newtv.loginservice
+com.zeasn.tv.assistant
+com.tpv.xmic.contentbrowser.ebony2k15
+com.tpv.ebony2K15_AppSource
+com.ktcp.video
+com.coocaa.appShell
+com.stvgame.atm
+com.tencent.karaoketv
+com.xiaodianshi.tv.yst
+com.ixigua.android.tv.wasu
+com.cibn.tv
+com.gitvdemo.video
+com.hisi.fbsample

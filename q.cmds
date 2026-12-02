@@ -1,0 +1,1 @@
+dumpsys activity activities | grep -i -E 'mResumedActivity' | head -3

@@ -1,0 +1,48 @@
+# Philips 70PUF7295/T3 — China-market set, TPV EBONY 2K15 board, HiSilicon V810
+# Android 8.0 (API 26), 1920x1080 @ density 320, stock home com.ktcp.launcher
+# Generated for this exact unit from the package list; nothing is uninstalled, only disabled.
+# Apply:   tools\disable.ps1 -TvHost 192.168.1.157 <this file>
+# Undo:    tools\restore.ps1 -TvHost 192.168.1.157 <this file>
+
+# --- 广告与遥测 / ads, telemetry, push, login ---
+com.tianci.ad                  # 天赐广告 SDK
+com.tv.morefun.mfstarter       # 内容聚合 + JPush 推送
+tv.newtv.loginservice          # NewTV 登录服务
+com.zeasn.tv.assistant         # Zeasn 助手 / 推荐
+com.tpv.xmic.contentbrowser.ebony2k15   # 内容浏览 / 推荐位
+com.tpv.ebony2K15_AppSource    # 应用来源推荐
+
+# --- 预装内容与商店 / preloaded content, store shell, demos ---
+com.ktcp.video                 # 酷开影视
+com.coocaa.appShell            # 酷开应用商店外壳
+com.stvgame.atm                # 游戏大厅
+com.tencent.karaoketv          # 全民K歌
+com.xiaodianshi.tv.yst         # 云视听小电视 (B站)
+com.ixigua.android.tv.wasu     # 西瓜视频 (华数)
+com.cibn.tv                    # CIBN 内容
+com.gitvdemo.video             # Gitv 演示
+com.hisi.fbsample              # 海思示例应用
+
+# --- 无用系统小工具 / unused AOSP extras ---
+com.tpv.xmic.help.ebony2k15    # 帮助中心
+com.tpv.xmic.calendar_2k15     # 日历
+com.android.email              # 邮件
+com.android.calculator2        # 计算器
+com.android.printservice.recommendation  # 打印推荐
+com.android.musicfx            # 音乐音效
+com.android.gallery3d          # 相册 (海思相册可用)
+com.android.dreams.phototable  # 照片屏保 (改用桌面自带时钟屏保)
+
+# --- 明确保留 / kept on purpose ---
+# com.ktcp.aiagent            酷开 AI 语音助手 (遥控语音键)
+# com.huawei.aiservice        语音 / AI 服务
+# com.tpv.xmic.epg.ebony2k15  节目单 EPG (Live TV 需要)
+# com.tpv.xmic.ota            系统 OTA 升级
+# com.ktcp.autoupgrade        酷开升级器
+# com.tpv.btrc.ota            蓝牙遥控固件升级
+# com.tpv.xmic.oobe           开机向导 (HOME claimant)
+# com.xmic.sourcechangeservice  信号源切换服务
+# com.tpv.xmic.dbcservice     PERSISTENT 系统服务
+# com.hisilicon.*             海思 TV 中间件 / 菜单 / 播放器 / 投屏
+# org.droidtv.*               DTV 中间件
+# com.android.* (其余)        系统核心，停用可能导致无法启动

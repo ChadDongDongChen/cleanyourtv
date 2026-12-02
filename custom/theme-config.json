@@ -1,0 +1,47 @@
+{
+  "background_color": "#1A1226",
+  "wallpaper": true,
+  "wallpaper_rotation_minutes": 0,
+  "wallpaper_dim": 22,
+  "dock_band": true,
+  "dock_glass": true,
+  "dock_opacity": 70,
+  "dock_title": true,
+  "rows_below_dock": 0,
+  "columns": 6,
+  "glass_style": "halo",
+  "ambient_glow": false,
+  "app_glow": true,
+  "icon_only_buttons": false,
+  "wifi_status_color": true,
+  "tile_menu": true,
+  "app_library": true,
+  "show_library_pill": false,
+  "library_apps": [
+    "com.hisilicon.miracast",
+    "cn.com.goldroid.tv.appstore.philips.hisiv810",
+    "com.ktcp.aiagent"
+  ],
+  "show_inputs_pill": true,
+  "source_panel_service": "com.gathin.tvhome/.SourceSwitchActivity",
+  "source_panel_action": "com.gathin.tvhome.SOURCE_PANEL",
+  "app_labels": [
+    "org.smarttube.stable=YouTube",
+    "org.jellyfin.androidtv=Jellyfin",
+    "com.hisilicon.android.hiRMService=电视中心",
+    "com.ktcp.aiagent=语音助手",
+    "com.hisilicon.miracast=手机投屏"
+  ],
+
+  "home_idle_clock_minutes": 10,
+  "clock_wallpaper": true,
+  "clock_wallpaper_dim": 70,
+  "locale": "zh-CN"
+}
+
+
+
+
+
+
+

@@ -22,6 +22,9 @@
     <string name="ethernet">Ethernet</string>
     <string name="offline">Offline</string>
     <string name="not_available">Not available on this TV</string>
+    <string name="sources">Sources</string>
+    <string name="back_to_home">Back to Home</string>
+    <string name="switching_source">Switching source…</string>
     <string name="cant_open">Can\'t open %1$s</string>
     <string name="date_format">EEEE  d MMMM</string>
     <!-- Date next to the clock on Home; a locale can split it over two lines with \n. -->

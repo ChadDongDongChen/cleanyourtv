@@ -1,0 +1,38 @@
+﻿echo @@com.tv.morefun.mfstarter
+dumpsys package com.tv.morefun.mfstarter | head -40
+echo @@com.tpv.launcherpartner
+dumpsys package com.tpv.launcherpartner | head -40
+echo @@com.zeasn.tv.assistant
+dumpsys package com.zeasn.tv.assistant | head -40
+echo @@com.coocaa.appShell
+dumpsys package com.coocaa.appShell | head -40
+echo @@com.ktcp.aiagent
+dumpsys package com.ktcp.aiagent | head -40
+echo @@com.tpv.tou
+dumpsys package com.tpv.tou | head -40
+echo @@com.tpv.smart.control.service
+dumpsys package com.tpv.smart.control.service | head -40
+echo @@com.tpv.functionadjust
+dumpsys package com.tpv.functionadjust | head -40
+echo @@com.tpv.othermenufunction
+dumpsys package com.tpv.othermenufunction | head -40
+echo @@com.tpv.setting
+dumpsys package com.tpv.setting | head -40
+echo @@com.tpv.contextualSetting
+dumpsys package com.tpv.contextualSetting | head -40
+echo @@com.tpv.ebony2K15_AppSource
+dumpsys package com.tpv.ebony2K15_AppSource | head -40
+echo @@com.xmic.sourcechangeservice
+dumpsys package com.xmic.sourcechangeservice | head -40
+echo @@com.tpv.xmic.recordersreminders.ebony2k15
+dumpsys package com.tpv.xmic.recordersreminders.ebony2k15 | head -40
+echo @@com.tpv.xmic.dbcservice
+dumpsys package com.tpv.xmic.dbcservice | head -40
+echo @@com.tpv.btrc.ota
+dumpsys package com.tpv.btrc.ota | head -40
+echo @@com.ktcp.autoupgrade
+dumpsys package com.ktcp.autoupgrade | head -40
+echo @@com.huawei.aiservice
+dumpsys package com.huawei.aiservice | head -40
+echo @@com.tpv.xmic.epg.ebony2k15
+dumpsys package com.tpv.xmic.epg.ebony2k15 | head -40

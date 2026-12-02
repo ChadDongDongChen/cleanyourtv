@@ -78,6 +78,14 @@
         android:allowBackup="false"
         android:localeConfig="@xml/locales_config">
 
+        <!-- Firmware without com.android.providers.userdictionary: com.android.settings crashes on resume
+             when it cannot find a provider for this authority, taking the Wi-Fi page with it. Harmless
+             stand-in; see UserDictionaryProvider. -->
+        <provider
+            android:name=".UserDictionaryProvider"
+            android:authorities="user_dictionary"
+            android:exported="true" />
+
         <activity
             android:name=".MainActivity"
             android:exported="true"
@@ -128,6 +136,15 @@
                 <category android:name="android.intent.category.DEFAULT" />
             </intent-filter>
         </activity>
+        <!-- Source picker for firmware with no TvInputManager (Philips 70PUF7295/T3): HDMI rows that call the
+             TV's com.xmic.sourcechangeservice. Opened from the Inputs pill (source_panel_service). -->
+        <activity
+            android:name=".SourceSwitchActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:theme="@style/Theme.TvHome"
+            android:screenOrientation="landscape" />
+
         <!-- Remote Settings button panel (settings_key_panel); own task so the app behind stays put.
              No screenOrientation: a translucent activity may not request one on Android 8.0 (API 26),
              which throws IllegalStateException in onCreate (#1122); a TV is landscape anyway. -->
